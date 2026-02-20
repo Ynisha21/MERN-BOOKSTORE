@@ -9,7 +9,7 @@ const port = process.env.PORT || 3001
 app.use(cors(
     {
 
-        orgin: 'http://localhost:5173'
+        //orgin: 'http://localhost:5173'
     }))
 // app.get('/', (req,res)=>{
 //     res.status(200).json("Hello")
